@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Hangar</string>
+    <string name="cadastrar_usuario">Cadastrar usuário</string>
+    <string name="cadastro_subtitle">Preencha os dados obrigatórios do perfil.</string>
+    <string name="cadastro_title">Cadastrar usuário</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="dashboard_title">Painel operacional</string>
+    <string name="email_documento">Usuário, e-mail ou CPF</string>
+    <string name="entrar">Entrar</string>
+    <string name="login_subtitle">Acesse aeronaves, manutenções e agenda com segurança.</string>
+    <string name="login_title">Controle do hangar, onde você estiver</string>
+    <string name="primeiro_acesso">Primeiro acesso</string>
+    <string name="recuperar_senha">Esqueci minha senha</string>
+    <string name="sair">Sair</string>
+    <string name="salvar_cadastro">Salvar cadastro</string>
+    <string name="senha">Senha</string>
+    <string name="aircraft_history_title">Histórico • %1$s</string>
+    <string name="aircraft_history_close">Fechar</string>
+    <string name="aircraft_history_empty">Nenhuma alteração de status registrada para esta aeronave.</string>
+    <string name="aircraft_history_transition">%1$s → %2$s</string>
+    <string name="aircraft_history_author">Alterado por %1$s</string>
+    <string name="aircraft_history_reason">Motivo: %1$s</string>
+    <string name="aircraft_history_return">Retorno previsto: %1$s</string>
+</resources>

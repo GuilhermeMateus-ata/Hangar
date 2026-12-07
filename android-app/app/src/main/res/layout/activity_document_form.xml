@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hangar_sky"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+        <TextView android:textSize="28sp" android:textColor="@color/hangar_navy" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Adicionar documento" android:fontFamily="sans-medium" />
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Formatos aceitos: PDF, JPG e PNG até 50 MB." />
+        <TextView android:textColor="@color/hangar_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Aeronave" />
+        <Spinner android:id="@+id/spinnerDocumentAircraft" style="@style/Hangar.Input" />
+        <Button android:id="@+id/buttonDocumentSelect" android:text="Selecionar arquivo" style="@style/Hangar.Button.Secondary" />
+        <TextView android:textColor="@color/hangar_text" android:id="@+id/textDocumentFile" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Nenhum arquivo selecionado" />
+        <TextView android:textSize="14sp" android:textColor="#B3261E" android:id="@+id/textDocumentError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+        <Button android:id="@+id/buttonDocumentSave" android:text="Salvar documento" style="@style/Hangar.Button.Primary" />
+        <Button android:id="@+id/buttonDocumentCancel" android:text="Cancelar" style="@style/Hangar.Button.Secondary" />
+    </LinearLayout>
+</ScrollView>

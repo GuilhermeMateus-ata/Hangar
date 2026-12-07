@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hangar_sky"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+        <TextView android:textSize="28sp" android:textColor="@color/hangar_navy" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Verificação em duas etapas" android:fontFamily="sans-medium" />
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Confirme o código temporário para continuar." />
+        <TextView android:textSize="16sp" android:textColor="@color/hangar_text" android:id="@+id/textMfaStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" />
+        <EditText android:id="@+id/inputMfaCode" android:hint="Código de 6 dígitos" android:inputType="number" style="@style/Hangar.Input" />
+        <Button android:id="@+id/buttonMfaConfirm" android:text="Confirmar" style="@style/Hangar.Button.Primary" />
+        <Button android:id="@+id/buttonMfaGenerate" android:text="Gerar novo código" style="@style/Hangar.Button.Secondary" />
+        <Button android:id="@+id/buttonMfaCancel" android:text="Cancelar" style="@style/Hangar.Button.Secondary" />
+    </LinearLayout>
+</ScrollView>

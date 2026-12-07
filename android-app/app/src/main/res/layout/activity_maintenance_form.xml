@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/hangar_sky" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:orientation="vertical" android:padding="22dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="28sp" android:textColor="@color/hangar_navy" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Registrar manutenção" android:fontFamily="sans-medium" />
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="A aeronave ficará indisponível até a conclusão do serviço." />
+        <TextView android:textColor="@color/hangar_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Aeronave" />
+        <Spinner android:id="@+id/spinnerMaintenanceAircraft" style="@style/Hangar.Input" />
+        <TextView android:textColor="@color/hangar_text" android:id="@+id/labelMaintenanceMechanic" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Mecânico responsável" />
+        <Spinner android:id="@+id/spinnerMaintenanceMechanic" style="@style/Hangar.Input" />
+        <TextView android:textColor="@color/hangar_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Tipo" />
+        <Spinner android:id="@+id/spinnerMaintenanceType" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputMaintenanceDate" android:hint="Data: AAAA-MM-DD" android:inputType="date" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputMaintenanceIssue" android:hint="Possível falha ou motivo" android:inputType="textCapSentences" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputMaintenanceDescription" android:hint="Descrição inicial do serviço (opcional)" android:inputType="textCapSentences" style="@style/Hangar.Input" />
+        <TextView android:textSize="14sp" android:textColor="#B3261E" android:id="@+id/textMaintenanceError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+        <Button android:id="@+id/buttonMaintenanceSave" android:text="Registrar manutenção" style="@style/Hangar.Button.Primary" />
+        <Button android:id="@+id/buttonMaintenanceCancel" android:text="Cancelar" style="@style/Hangar.Button.Secondary" />
+    </LinearLayout>
+</ScrollView>

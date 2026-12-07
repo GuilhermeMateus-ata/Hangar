@@ -1,0 +1,17 @@
+/android-app/.gradle/
+/android-app/.kotlin/
+/android-app/.idea/
+/android-app/local.properties
+build/
+*.iml
+*.jks
+*.keystore
+*.apk
+*.aab
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.db-wal
+*.db-shm
+*.db-journal

@@ -1,0 +1,42 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "br.com.fatecaracatuba.hangar"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "br.com.fatecaracatuba.hangar"
+        minSdk 26
+        targetSdk 36
+        versionCode 8
+        versionName "0.2.1-r4"
+        testInstrumentationRunner "br.com.fatecaracatuba.hangar.data.HangarSmokeTest"
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    sourceSets {
+        main {
+            assets.srcDirs = ["src/main/assets", "../../database/migrations"]
+        }
+        debug {
+            assets.srcDir "../../database/seeds"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

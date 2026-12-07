@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/hangar_sky" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:orientation="vertical" android:paddingTop="28dp" android:paddingBottom="36dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingEnd="20dp">
+        <TextView android:textSize="28sp" android:textColor="@color/hangar_navy" android:id="@+id/textCadastroTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cadastro_title" android:fontFamily="sans-medium" />
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/cadastro_subtitle" />
+        <TextView android:textColor="@color/hangar_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="Tipo de usuário" android:fontFamily="sans-medium" />
+        <Spinner android:id="@+id/spinnerCadastroPerfil" android:contentDescription="Tipo de usuário" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputNome" android:hint="Nome completo *" android:inputType="textCapWords" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputEmail" android:hint="E-mail *" android:inputType="textEmailAddress" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputTelefone" android:hint="Telefone *" android:inputType="phone" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputNomeUsuario" android:hint="Nome de usuário (opcional)" android:inputType="text" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputSenhaCadastro" android:hint="Senha com no mínimo 8 caracteres *" android:inputType="textPassword" style="@style/Hangar.Input" />
+        <LinearLayout android:orientation="vertical" android:id="@+id/groupAdministrador" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:id="@+id/inputHangarNome" android:hint="Nome do hangar *" android:inputType="textCapWords" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputHangarLocalizacao" android:hint="Localização do hangar *" android:inputType="textPostalAddress" style="@style/Hangar.Input" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/groupPiloto" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:id="@+id/inputPilotoCpf" android:hint="CPF ou documento *" android:inputType="text" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputPilotoNascimento" android:hint="Nascimento AAAA-MM-DD *" android:inputType="date" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputPilotoLicenca" android:hint="Licença ANAC *" android:inputType="text" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputPilotoCategoria" android:hint="Categoria da licença (PPL, CPL, ATPL) *" android:inputType="textCapCharacters" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputPilotoValidade" android:hint="Validade da licença AAAA-MM-DD *" android:inputType="date" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputPilotoHoras" android:hint="Horas de voo *" android:inputType="numberDecimal" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputPilotoHabilitacoes" android:hint="Habilitações separadas por vírgula *" android:inputType="textCapCharacters" style="@style/Hangar.Input" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/groupMecanico" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:id="@+id/inputMecanicoCpf" android:hint="CPF *" android:inputType="text" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputMecanicoCrea" android:hint="Registro CREA/ANAC *" android:inputType="textCapCharacters" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputMecanicoCertificado" android:hint="URI do certificado ANAC *" android:inputType="textUri" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputMecanicoValidade" android:hint="Validade do certificado AAAA-MM-DD" android:inputType="date" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputMecanicoExperiencia" android:hint="Anos de experiência" android:inputType="number" style="@style/Hangar.Input" />
+            <EditText android:id="@+id/inputMecanicoEspecializacoes" android:hint="Especializações separadas por vírgula *" android:inputType="textCapSentences" style="@style/Hangar.Input" />
+        </LinearLayout>
+        <TextView android:textSize="14sp" android:textColor="@color/hangar_error" android:id="@+id/textCadastroErro" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:accessibilityLiveRegion="polite" />
+        <Button android:id="@+id/buttonSalvarCadastro" android:text="@string/salvar_cadastro" style="@style/Hangar.Button.Primary" />
+        <Button android:id="@+id/buttonCancelarCadastro" android:text="@string/cancelar" style="@style/Hangar.Button.Secondary" />
+    </LinearLayout>
+</ScrollView>

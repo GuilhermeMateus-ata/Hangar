@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <color name="hangar_blue">#ff2563a6</color>
+    <color name="hangar_border">#ffd9e2ea</color>
+    <color name="hangar_error">#ffb42318</color>
+    <color name="hangar_muted">#ff617181</color>
+    <color name="hangar_navy">#ff12385b</color>
+    <color name="hangar_navy_dark">#ff09243d</color>
+    <color name="hangar_orange">#ffef8e32</color>
+    <color name="hangar_sky">#ffeaf3fa</color>
+    <color name="hangar_success">#ff19734b</color>
+    <color name="hangar_surface">#ffffffff</color>
+    <color name="hangar_text">#ff17212b</color>
+</resources>

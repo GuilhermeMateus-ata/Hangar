@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hangar_sky"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+        <TextView android:textSize="28sp" android:textColor="@color/hangar_navy" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Preferências" android:fontFamily="sans-medium" />
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_muted" android:id="@+id/textSettingsUser" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" />
+        <TextView android:textSize="18sp" android:textColor="@color/hangar_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Notificações de alertas do motor" android:fontFamily="sans-medium" />
+        <CheckBox android:textSize="16sp" android:textColor="@color/hangar_text" android:id="@+id/checkPush" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Avisos internos/push" />
+        <CheckBox android:textSize="16sp" android:textColor="@color/hangar_text" android:id="@+id/checkEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Avisos por e-mail" />
+        <Button android:id="@+id/buttonSettingsSave" android:text="Salvar preferências" style="@style/Hangar.Button.Primary" />
+        <Button android:id="@+id/buttonSettingsBack" android:text="Voltar" style="@style/Hangar.Button.Secondary" />
+    </LinearLayout>
+</ScrollView>

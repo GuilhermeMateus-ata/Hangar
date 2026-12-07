@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/hangar_sky" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:orientation="vertical" android:padding="22dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_orange" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HANGAR" android:fontFamily="sans-medium" android:letterSpacing="0.12" />
+        <TextView android:textSize="28sp" android:textColor="@color/hangar_navy" android:id="@+id/textCollectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:fontFamily="sans-medium" />
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_muted" android:id="@+id/textCollectionSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" />
+        <Button android:id="@+id/buttonCollectionAdd" style="@style/Hangar.Button.Primary" />
+        <TextView android:textSize="16sp" android:textColor="@color/hangar_muted" android:gravity="center" android:id="@+id/textCollectionEmpty" android:background="@drawable/bg_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Nenhum registro encontrado." />
+        <LinearLayout android:orientation="vertical" android:id="@+id/collectionContainer" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        </LinearLayout>
+        <Button android:id="@+id/buttonCollectionBack" android:text="Voltar ao painel" style="@style/Hangar.Button.Secondary" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/hangar_sky" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:orientation="vertical" android:padding="22dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="28sp" android:textColor="@color/hangar_navy" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Novo agendamento" android:fontFamily="sans-medium" />
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Use o formato indicado para datas e horários." />
+        <TextView android:textColor="@color/hangar_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Aeronave ativa" />
+        <Spinner android:id="@+id/spinnerScheduleAircraft" style="@style/Hangar.Input" />
+        <TextView android:textColor="@color/hangar_text" android:id="@+id/labelSchedulePilot" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Piloto" />
+        <Spinner android:id="@+id/spinnerSchedulePilot" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputScheduleStart" android:hint="Início: AAAA-MM-DD HH:MM" android:inputType="text" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputScheduleEnd" android:hint="Término: AAAA-MM-DD HH:MM" android:inputType="text" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputSchedulePurpose" android:hint="Finalidade do voo" android:inputType="textCapSentences" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputScheduleOrigin" android:hint="Origem" android:inputType="textCapWords" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputScheduleDestination" android:hint="Destino" android:inputType="textCapWords" style="@style/Hangar.Input" />
+        <EditText android:id="@+id/inputSchedulePassengers" android:hint="Passageiros: um nome por linha (opcional)" android:minLines="3" android:inputType="textCapWords|textMultiLine" style="@style/Hangar.Input" />
+        <TextView android:textSize="14sp" android:textColor="#B3261E" android:id="@+id/textScheduleError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+        <Button android:id="@+id/buttonScheduleSave" android:text="Salvar agendamento" style="@style/Hangar.Button.Primary" />
+        <Button android:id="@+id/buttonScheduleCancel" android:text="Cancelar" style="@style/Hangar.Button.Secondary" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/hangar_sky" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:orientation="vertical" android:padding="22dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_orange" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HANGAR" android:fontFamily="sans-medium" android:letterSpacing="0.12" />
+        <TextView android:textSize="28sp" android:textColor="@color/hangar_navy" android:id="@+id/textBoasVindas" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/dashboard_title" android:fontFamily="sans-medium" />
+        <TextView android:textSize="15sp" android:textColor="@color/hangar_muted" android:id="@+id/textPerfil" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:elevation="3dp">
+            <TextView android:textSize="18sp" android:textColor="@color/hangar_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Resumo do sistema" android:fontFamily="sans-medium" />
+            <TextView android:textSize="16sp" android:textColor="@color/hangar_navy" android:id="@+id/textAeronaves" android:background="@drawable/bg_stat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" />
+            <TextView android:textSize="16sp" android:textColor="@color/hangar_navy" android:id="@+id/textAgendamentos" android:background="@drawable/bg_stat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" />
+            <TextView android:textSize="16sp" android:textColor="@color/hangar_navy" android:id="@+id/textManutencoes" android:background="@drawable/bg_stat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" />
+        </LinearLayout>
+        <TextView android:textSize="18sp" android:textColor="@color/hangar_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="Operações" android:fontFamily="sans-medium" />
+        <Button android:id="@+id/buttonAeronaves" android:text="Aeronaves" style="@style/Hangar.Button.Primary" />
+        <Button android:id="@+id/buttonAgendamentos" android:text="Agenda de voos" style="@style/Hangar.Button.Secondary" />
+        <Button android:id="@+id/buttonManutencoes" android:text="Manutenções" style="@style/Hangar.Button.Secondary" />
+        <Button android:id="@+id/buttonVoos" android:text="Registro de voos" style="@style/Hangar.Button.Secondary" />
+        <Button android:id="@+id/buttonAlertas" android:text="Alertas do motor" style="@style/Hangar.Button.Secondary" />
+        <Button android:id="@+id/buttonDocumentos" android:text="Documentos" style="@style/Hangar.Button.Secondary" />
+        <Button android:id="@+id/buttonPreferencias" android:text="Preferências de notificação" style="@style/Hangar.Button.Secondary" />
+        <Button android:id="@+id/buttonCadastrarUsuario" android:text="Usuários" style="@style/Hangar.Button.Secondary" />
+        <Button android:id="@+id/buttonSair" android:text="@string/sair" style="@style/Hangar.Button.Secondary" />
+    </LinearLayout>
+</ScrollView>
